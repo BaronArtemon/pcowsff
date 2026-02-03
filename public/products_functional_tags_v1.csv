@@ -1,0 +1,76 @@
+SKU,Name,Brand,Category,Retail Price AED,SpecType
+knx-multifunction-actuator-with-knx-secure-4-outputs-16-a-for-fcu-1,KNX multifunction actuator with KNX Secure - 4 outputs 16 A (FOR FCU),Sonos,System equipment,1260,multifunction_actuator_4
+knx-multifunction-actuator-with-knx-secure-12-outputs-16-a-2,KNX multifunction actuator with KNX Secure - 12 outputs 16 A,Sonos,System equipment,2158,multifunction_actuator_12
+knx-multifunction-actuator-with-knx-secure-8-outputs-16-a-3,KNX multifunction actuator with KNX Secure - 8 outputs 16 A,Sonos,System equipment,1444,multifunction_actuator_8
+din-rail-universal-dimming-actuator-rlc-led-cfl-4,"DIN rail universal dimming actuator (RLC, LED, CFL)",tba,System equipment,992,dimming_actuator
+apple-tv-4k-ethernet-5,Apple TV 4K + Ethernet,Apple,System equipment,619,apple_tv
+1home-server-knx-proknx-to-matter-6,1Home Server KNX ProKNX to Matter,1Home,System equipment,4999,1home_server
+ip-secure-interface-7,IP secure interface,GIRA,System equipment,2485,knx_ip_interface
+knx-bus-power-supply-1280-ma-8,KNX bus power supply 1280 mA,Ekinex,System equipment,2970,knx_power_supply
+knx-line-coupler-9,KNX Line Coupler,Ekinex,System equipment,1602,knx_line_coupler
+knx-universal-power-supply-640-ma-with-additional-output-10,KNX Universal power supply 640 mA with additional output,GIRA,System equipment,1344,knx_power_supply
+universal-actuator-11,Universal actuator,tba,System equipment,1290,universal_actuator
+ek-pws-uk-12,EK-PWS-UK,Ekinex,Standard electrical hardware (sockets),804,power_socket
+ek-pws-uk-usb-socket-point-uk-usb-13,EK-PWS-UK-USB: Socket point - UK USB,Ekinex,Standard electrical hardware (sockets),964,power_socket
+ek-pws-uk-usb-socket-point-uk-usb-keystone-module-2-places-14,EK-PWS-UK-USB: Socket point - UK USB / Keystone module 2 places,Ekinex,Standard electrical hardware (sockets),1974,power_socket
+ekinex-double-uk-power-socket-set-fenix-ntm-grey-15,Ekinex Double UK Power Socket Set (Fenix NTM Grey),Ekinex,Standard electrical hardware (sockets),1064,power_socket
+ekinex-uk-power-socket-set-fenix-ntm-grey-16,Ekinex UK Power Socket Set (Fenix NTM Grey),Ekinex,Standard electrical hardware (sockets),1064,power_socket
+socket-point-uk-17,Socket point - UK,Ekinex,Standard electrical hardware (sockets),804,power_socket
+socket-point-uk-1-gang-18,Socket point - UK 1 gang,Ekinex,Standard electrical hardware (sockets),787,power_socket
+socket-point-uk-2-gang-19,Socket point - UK 2 gang,Ekinex,Standard electrical hardware (sockets),1868,power_socket
+socket-point-uk-3-gang-20,Socket point - UK 3 gang,Ekinex,Standard electrical hardware (sockets),1868,power_socket
+western-digital-purple-6tb-3-5-surveillance-hard-drive-sata-6-gb-s-64mb-cache-size-5400-rpm-cmr-recording-technology-built-to-handle-up-to-64-cameras-per-drive-wd60purz-21,"Western Digital Purple 6TB 3.5'' Surveillance Hard Drive, SATA 6 Gb/s, 64MB Cache Size, 5400 Rpm, CMR Recording Technology, Built to Handle Up to 64 Cameras Per Drive | WD60PURZ",Western Digital,Security & Access,609,storage_hdd
+aqara-hub-m3-22,Aqara Hub M3,Aqara,Security & Access,739,Security_hub
+aqara-smart-door-lock-d100-23,Aqara Smart Door Lock D100,Aqara,Security & Access,2499,smart_lock
+g5-ptz-corner-mount-24,G5 PTZ Corner Mount,Ubiquiti,Security & Access,420,mount
+uvc-g6-ptz-w-25,UVC-G6-PTZ-W,Ubiquiti,Security & Access,1665,camera_ptz
+knx-ip-router-26,KNX-IP Router,GIRA,Network equipment,2568,knx_ip_router
+u7-outdoor-all-weather-wifi-7-ap-with-4-spatial-streams-an-integrated-directional-super-antenna-and-versatile-mounting-options-27,"U7 Outdoor ‚ All-weather WiFi 7 AP with 4 spatial streams, an integrated directional super antenna, and versatile mounting options.",Ubiquiti,Network equipment,690,wifi_ap
+ubiquiti-networks-u7-pro-tri-band-wi-fi-7-access-point-28,Ubiquiti Networks U7 Pro Tri-Band Wi-Fi 7 Access Point,Ubiquiti,Network equipment,690,wifi_ap
+ubiquiti-unifi-cloud-gateway-fiber-router-full-unifi-os-5x-2-5gbe-2x-sfp-nvme-ssd-slot-30w-poe-port-29,"Ubiquiti UniFi Cloud Gateway Fiber Router – Full UniFi OS, 5x 2.5GbE, 2x SFP+, NVMe SSD Slot, 30W PoE+ Port",Ubiquiti,Network equipment,1225,router_gateway
+ekinex-dual-rj45-cat6-network-port-30,Ekinex Dual RJ45 (Cat6) Network Port,Ekinex,Network equipment,1064,rj45_dual_cat6_outlet
+pro-hd-24-poe-professional-grade-layer-3-etherlighting-switch-with-2-10-gbe-poe-22-2-5-gbe-poe-and-4-10g-sfp-ports-31,"Pro HD 24 PoE‚ Professional-grade, Layer 3 Etherlighting‚Ñ¢ switch with (2) 10 GbE PoE++, (22) 2.5 GbE PoE++, and (4) 10G SFP+ ports.",Ubiquiti,Network equipment,3680,poe_switch
+ubiquiti-unifi-u7-pro-xg-wifi-7-tri-band-access-point-with-10-gbe-uplink-32,Ubiquiti UniFi U7 Pro XG WiFi 7 Tri Band Access Point with 10 GbE Uplink,Ubiquiti,Network equipment,850,wifi_access_point
+ubiquiti-usw-pro-xg-8-poe-unifi-pro-xg-8-poe-33,"Ubiquiti USW-Pro-XG-8-PoE, UniFi Pro XG 8 PoE",Ubiquiti,Network equipment,2415,poe_switch
+dream-machine-pro-10g-cloud-gateway-with-100-unifi-device-1-000-client-support-and-3-5-gbps-ips-routing-includes-full-unifi-application-suite-for-device-management-34,"Dream Machine Pro 10G Cloud Gateway with 100+ UniFi device / 1,000+ client support and 3.5 Gbps IPS routing. Includes full UniFi application suite for device management",Ubiquiti,Network equipment,1574,gateway_router
+knx-dimmer-90-230v-50-60hz-4-channels-35,KNX Dimmer 90-230V~50/60Hz 4-channels,Ekinex,Lighting Control,3273,knx_phase_dimmer
+dali-cable-knx-cable-cat6-ha-panel-accessories-36,"Dali cable, KNX cable, Cat6, HA Panel + Accessories",tba,Lighting control,5890,cables_panels_accessories
+knx-switching-actuator-16-gang-16-a-37,"KNX switching actuator 16-gang, 16 A",GIRA,Lighting control,1910,knx_relay_actuator
+4-fold-binary-output-38,4-fold binary output,Ekinex,Lighting control,1456,knx_relay_actuator
+actuator-for-on-off-lighting-groups-8-channel-39,Actuator for on|off lighting groups (8 channel),tba,Lighting control,1590,relay_actuator
+dali-cable-knx-cable-cat7-ha-panel-accessories-40,"Dali cable, KNX cable, Cat7, HA Panel + Accessories",tba,Lighting control,5890,cables_panels_accessories
+dali-control-for-spots-tracks-64-elements-41,"DALI control (for spots, tracks) (64 elements)",tba,Lighting control,2988,dali_controller
+dali-relay-42,DALI relay,tba,Lighting control,220,dali_relay
+interface-64-x2-knx-dali-interface-2-channels-up-to-64-devices-per-channel-43,"Interface 64 X2. KNX-DALI Interface (2 channels, up to 64 devices per channel)",Sonos,Lighting control,3240,knx_dali_gateway
+knx-dali-gateway-2-channels-44,KNX / DALI Gateway 2 channels,GIRA,Lighting control,3240,knx_dali_gateway
+box-for-irrigation-45,Box for irrigation,tba,Irrigation,350,irrigation_box
+smart-irrigation-system-1-8-zones-yardian-pro-46,Smart irrigation system 1-8 zones (Yardian Pro),Yardian,Irrigation,350,irrigation_controller
+8-fold-pushbutton-led-rgb-47,8-fold pushbutton - LED RGB,Ekinex,Control hardware,2528,keypad_8fold
+e2e-tp-8-4-fold-pushbutton-48,E2E-TP-8: 4-fold pushbutton,Ekinex,Control hardware,2084,keypad_4fold
+ek-e2e-tp-8-4-fold-pushbutton-custom-buttons-49,EK-E2E-TP-8: 4-fold pushbutton (custom buttons),Ekinex,Control hardware,2150,keypad_4fold
+ipad-10-9-black-frame-charger-in-wall-50,Ipad 10.9 + Black frame + charger in wall,Apple,Control hardware,3800,inwall_tablet
+ipad-10-9-titanium-frame-charger-in-wall-51,Ipad 10.9 + Titanium frame + charger in wall,Apple,Control hardware,3800,inwall_tablet
+knx-secure-multifunctional-real-presence-sensor-52,KNX Secure multifunctional real presence sensor,tba,Control hardware,1516,presence_sensor
+presence-sensor-53,Presence Sensor,tba,Control hardware,1599,presence_sensor
+zennio-up-to-6-button-custom-engraving-keypad-54,Zennio up to 6 button custom engraving keypad,Zennio,Control hardware,1190,keypad
+zennio-up-to-6-button-custom-engraving-keypad-55,Zennio up to 6 button custom engraving keypad,Zennio,Control hardware,1190,keypad
+room-temperature-controller-er2-56,Room temperature controller ER2,Ekinex,Climate Control (HVAC),2218,keypad_thermostat_set
+ekinex-keypad-thermostat-uk-power-socket-set-with-custom-rockers-fenix-ntm-grey-57,"Ekinex Keypad, Thermostat & UK Power Socket Set with Custom Rockers (Fenix NTM Grey)",Ekinex,Climate control,1516,keypad_thermostat_set
+fancoil-controller-3-speed-and-0-10v-58,Fancoil controller 3 speed and 0-10V,Ekinex,Climate control,2094,knx_bus_cable
+zennio-thermostat-capacitive-touch-panel-59,Zennio thermostat (Capacitive touch panel),Zennio,Climate control,1850,knx_touch_panel
+ek-e73-tp-room-temperature-controller-ek-e2e-tp-8-8-fold-pushbutton-custom-buttons-60,EK-E73-TP: Room temperature controller / EK-E2E-TP-8: 8-fold pushbutton (custom buttons),Ekinex,Climate control,4471,keypad_thermostat_set
+box-fc-0-10v-knx-fan-coil-unite-actuator-0-10-valve-61,BOX FC 0-10V KNX fan coil unite actuator. ( 0-10) valve,GIRA,Climate control,1620,knx_fancoil_controller
+box-fc-0-10v-valve-gira-knx-fan-coil-unit-actuator-0-10v-valve-62,BOX FC 0-10V VALVE Gira KNX fan coil unit actuator (0-10V valve),GIRA,Climate control,1620,knx_fancoil_controller
+ekinex-keypad-thermostat-set-with-custom-rockers-63,Ekinex Keypad & Thermostat Set with Custom Rockers,Ekinex,Climate control,1516,keypad_thermostat_set
+ekinex-keypad-with-integrated-thermostat-custom-rockers-64,Ekinex Keypad with Integrated Thermostat & Custom Rockers,Ekinex,Climate control,1516,keypad_thermostat_set
+curtains-and-compatible-track-kit-v2-65,Curtains and compatible track (KIT) v2,tba,Automated shading,1780,curtain_motor_kit
+roller-blinds-knx-motor-supply-only-roller-blinds-manufacturer-66,Roller Blinds KNX motor (Supply Only ‚- Roller Blinds Manufacturer),tba,Automated shading,1280,roller_blind_motor
+in-ceiling-speakers-67,In-Ceiling Speakers,Ekinex,Audio system,1890,non_estimatable_accessory
+outdoor-speakers-by-sonos-and-sonance-pair-68,Outdoor Speakers by Sonos and Sonance (pair),Sonos,Audio system,3800,speaker_outdoor_pair
+sonos-by-sonance-6-5-in-ceiling-speakers-pair-69,"Sonos By Sonance 6.5"" In-ceiling Speakers (pair)",Sonos,Audio system,2799,in_ceiling_speakers_pair
+control4-core1-controller-70,Control4 CORE1 Controller,Control4,Audio system,3677,control4_controller
+multiroom-amplifire-sonos-71,Multiroom amplifire sonos,Sonos,Audio system,3389,amplifier
+sonos-amplifier-72,Sonos Amplifier,Sonos,Audio system,3389,amplifier
+sonos-era-100-73,Sonos era 100,Sonos,Audio system,1149,speaker
+in-ceiling-mount-for-sonos-era-100-sonos-one-one-sl-black-white-74,"in-Ceiling Mount for Sonos ERA 100, Sonos One/One SL - Black/White",tba,Audio system,950,mount
+speaker-wire-12-2-speaker-wire-75,Speaker Wire 12/2 speaker wire,tba,Audio system,1100,speaker_wire

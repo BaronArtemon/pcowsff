@@ -1,0 +1,8 @@
+
+{
+  "name": "Function fixator",
+  "description": "An AI-powered application that generates professional PDF estimates from smart home dashboard screenshots by mapping visual requirements to a product CSV database using Gemini 2.5.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

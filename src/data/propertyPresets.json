@@ -1,0 +1,82 @@
+[
+  {
+    "id": "preset-3br-apt",
+    "name": "3 Bedroom Apartment",
+    "rooms": [
+      {
+        "roomType": "Living Room",
+        "count": 1
+      },
+      {
+        "roomType": "Kitchen",
+        "count": 1
+      },
+      {
+        "roomType": "Corridor",
+        "count": 1
+      },
+      {
+        "roomType": "Master Bedroom",
+        "count": 1
+      },
+      {
+        "roomType": "Bedroom",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "preset-villa-small",
+    "name": "Small Villa",
+    "rooms": [
+      {
+        "roomType": "Living Room",
+        "count": 2
+      },
+      {
+        "roomType": "Kitchen",
+        "count": 1
+      },
+      {
+        "roomType": "Bedroom",
+        "count": 2
+      },
+      {
+        "roomType": "Master Bedroom",
+        "count": 1
+      },
+      {
+        "roomType": "Bathroom",
+        "count": 3
+      },
+      {
+        "roomType": "Office",
+        "count": 1
+      },
+      {
+        "roomType": "Corridor",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "preset-service-rooms",
+    "name": "Service & Utility Rooms",
+    "rooms": [
+      { "roomType": "STORAGE", "count": 1 },
+      { "roomType": "ENTRY", "count": 1 },
+      { "roomType": "FOYE", "count": 1 },
+      { "roomType": "HAAL", "count": 1 },
+      { "roomType": "MAID", "count": 1 },
+      { "roomType": "DINING ROOM", "count": 1 },
+      { "roomType": "TERRACE", "count": 1 },
+      { "roomType": "GARAGE", "count": 1 },
+      { "roomType": "WASH", "count": 1 },
+      { "roomType": "STAIR HALL", "count": 1 },
+      { "roomType": "STUDY", "count": 1 },
+      { "roomType": "BALCONY", "count": 1 },
+      { "roomType": "DRESSING", "count": 1 },
+      { "roomType": "LAUNDRY", "count": 1 }
+    ]
+  }
+]
